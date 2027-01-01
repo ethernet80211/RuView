@@ -297,6 +297,7 @@ markers = [
     "london: marks tests using London School TDD style",
 ]
 asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
 
 [tool.coverage.run]
 source = ["src"]
